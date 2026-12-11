@@ -4,8 +4,8 @@
 const CLIENTE = {
   nombre: "Lomitería Don Juan",
   descripcion: "El lomito más rico de Villarrica. Hecho al momento, con pan casero.",
-  badge: "⭐ 4.8 • 120 reseñas en Google",
-  info: "📍 Av. Gral. Díaz c/ Mcal. Estigarribia, Villarrica<br>🕒 Lun a Dom • 11:00 a 23:00 hs",
+  badge: "<span class='material-symbols-rounded inline-icon'>grade</span> 4.8 • 120 reseñas en Google",
+  info: "<span class='material-symbols-rounded inline-icon'>location_on</span> Av. Gral. Díaz c/ Mcal. Estigarribia, Villarrica<br><span class='material-symbols-rounded inline-icon'>schedule</span> Lun a Dom • 11:00 a 23:00 hs",
   whatsapp: "595984123456", // sin + , sin espacios
   mapsUrl: "https://maps.app.goo.gl/TU-LINK",
   instagram: "@donjuan.villarrica",

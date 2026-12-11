@@ -2,7 +2,7 @@
 document.getElementById('page-title').textContent = CLIENTE.nombre + " | Villarrica";
 document.getElementById('business-name').textContent = CLIENTE.nombre;
 document.getElementById('business-desc').textContent = CLIENTE.descripcion;
-document.getElementById('badge').textContent = CLIENTE.badge;
+document.getElementById('badge').innerHTML = CLIENTE.badge;
 document.getElementById('business-info').innerHTML = CLIENTE.info;
 document.getElementById('hero-img').src = CLIENTE.imagenPortada;
 document.getElementById('how-to-order').innerHTML = CLIENTE.comoPedir;
@@ -25,7 +25,7 @@ CLIENTE.productos.forEach(p => {
       <div class="info">
         <div style="display:flex;justify-content:space-between"><strong>${p.nombre}</strong><strong>${p.precio}</strong></div>
         <p style="font-size:13px;color:#666">${p.desc}</p>
-        <a class="btn-pedir" href="${link}" target="_blank">Pedir este →</a>
+        <a class="btn-pedir" href="${link}" target="_blank">Pedir este <span class="material-symbols-rounded inline-icon">arrow_forward</span></a>
       </div>
     </div>
   `;

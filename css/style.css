@@ -1,25 +1,99 @@
 :root{
   --primary:#25D366;
+  --primary-hover:#1eb856;
   --bg:#FFF8F0;
   --text:#111;
   --accent:#FFC107;
+  --card:#ffffff;
+  --muted:#666;
 }
-*{margin:0;padding:0;box-sizing:border-box}
+
+_{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text)}
-/* Hero */
-#hero{position:relative;height:520px;display:flex;align-items:flex-end}
+img{display:block;max-width:100%}
+
+/* ===== HERO - MOBILE ===== */
+#hero{position:relative;min-height:520px;display:flex;align-items:flex-end}
 #hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,black,transparent)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.9),rgba(0,0,0,.35) 55%,transparent)}
 .hero-content{position:relative;padding:20px;width:100%;max-width:480px;margin:0 auto;color:#fff}
-#business-name{font-size:36px;font-weight:900;line-height:1.05;margin-top:10px}
+#badge{display:inline-block;background:var(--accent);color:#000;font-size:12px;font-weight:800;padding:6px 12px;border-radius:999px}
+#business-name{font-size:36px;font-weight:900;line-height:1.05;margin-top:12px}
+#business-desc{margin-top:8px;font-size:15px;line-height:1.4;color:rgba(255,255,255,.9)}
+#business-info{margin-top:10px;font-size:14px;line-height:1.5}
 .hero-buttons{display:flex;gap:8px;margin-top:16px}
-#btn-wa-hero{background:var(--primary);color:#fff;flex:1;text-align:center;padding:14px;border-radius:12px;font-weight:700;text-decoration:none}
-#btn-maps-hero{background:#fff;color:#000;padding:14px 16px;border-radius:12px;font-weight:700;text-decoration:none}
-/* Productos */
-main{max-width:480px;margin:0 auto;padding:16px;padding-bottom:100px}
-.product-card{background:#fff;border-radius:16px;display:flex;overflow:hidden;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
-.product-card img{width:110px;height:110px;object-fit:cover}
-.product-card .info{padding:12px;flex:1}
-.product-card .btn-pedir{display:inline-block;margin-top:8px;background:#000;color:#fff;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
+#btn-wa-hero{background:var(--primary);color:#fff;flex:1;text-align:center;padding:14px 10px;border-radius:12px;font-weight:800;text-decoration:none;font-size:14px}
+#btn-wa-hero:hover{background:var(--primary-hover)}
+#btn-maps-hero{background:#fff;color:#000;padding:14px 16px;border-radius:12px;font-weight:800;text-decoration:none;font-size:14px}
+
+/* ===== CONTENIDO - MOBILE ===== */
+main{max-width:480px;margin:0 auto;padding:16px;padding-bottom:110px}
+main h2{font-size:20px;font-weight:900;margin:10px 0 14px}
+#products-list{display:flex;flex-direction:column;gap:12px}
+.product-card{background:var(--card);border-radius:16px;display:flex;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.product-card img{width:110px;height:110px;object-fit:cover;flex-shrink:0}
+.product-card .info{padding:12px;flex:1;min-width:0}
+.product-card .info .top{display:flex;justify-content:space-between;gap:8px}
+.product-card .info p{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.4}
+.btn-pedir{display:inline-block;margin-top:8px;background:#000;color:#fff;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:700;text-decoration:none}
 .info-box{background:#000;color:#fff;border-radius:16px;padding:16px;margin-top:24px}
-#btn-wa-float{position:fixed;bottom:16px;left:16px;right:16px;max-width:448px;margin:0 auto;background:var(--primary);color:#fff;text-align:center;font-weight:900;padding:16px;border-radius:16px;text-decoration:none;box-shadow:0 10px 20px rgba(0,0,0,.2);z-index:50}
+.info-box h3{font-size:16px}
+.info-box p{font-size:14px;color:rgba(255,255,255,.85);margin-top:6px;line-height:1.6}
+.footer-note{text-align:center;margin-top:22px;font-size:13px;color:var(--muted);line-height:1.6}
+
+/* ===== BOTON FLOTANTE - MOBILE ===== */
+#btn-wa-float{position:fixed;bottom:16px;left:16px;right:16px;max-width:448px;margin:0 auto;background:var(--primary);color:#fff;text-align:center;font-weight:900;padding:16px;border-radius:16px;text-decoration:none;box-shadow:0 10px 20px rgba(0,0,0,.25);z-index:50;font-size:14px}
+
+/* ================================================= */
+/* ===== TABLET - desde 768px ===== */
+/* ================================================= */
+@media (min-width:768px){
+  #hero{min-height:560px}
+  .hero-content{max-width:720px;padding:28px}
+  #business-name{font-size:48px}
+  #business-desc{font-size:17px;max-width:520px}
+  .hero-buttons{max-width:520px}
+  main{max-width:720px;padding:24px;padding-bottom:110px}
+  main h2{font-size:24px}
+  #products-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .product-card{flex-direction:column}
+  .product-card img{width:100%;height:180px}
+  .product-card .info{padding:16px}
+}
+
+/* ================================================= */
+/* ===== NOTEBOOK / PC - desde 1024px ===== */
+/* ================================================= */
+@media (min-width:1024px){
+  #hero{min-height:620px;align-items:center}
+  .hero-overlay{background:linear-gradient(to right,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.15) 100%)}
+  .hero-content{max-width:1100px;padding:40px}
+  #business-name{font-size:64px;max-width:700px}
+  #business-desc{font-size:19px;max-width:600px}
+  #business-info{font-size:15px}
+  .hero-buttons{max-width:560px}
+  #btn-wa-hero{padding:16px;font-size:15px}
+  #btn-maps-hero{padding:16px 22px;font-size:15px}
+
+  main{max-width:1100px;padding:32px 40px 120px}
+  main h2{font-size:28px;margin:16px 0 20px}
+  #products-list{grid-template-columns:repeat(3,1fr);gap:20px}
+  .product-card{transition:transform .2s}
+  .product-card:hover{transform:translateY(-4px)}
+  .product-card img{height:210px}
+  .info-box{display:flex;gap:24px;align-items:center;padding:22px 26px}
+  .info-box h3{font-size:20px;white-space:nowrap}
+  .info-box p{margin-top:0}
+
+  /* En PC el botón flotante ya no ocupa todo el ancho */
+  #btn-wa-float{left:auto;right:24px;bottom:24px;width:auto;padding:16px 24px;border-radius:999px}
+}
+
+/* ================================================= */
+/* ===== PANTALLA GRANDE - desde 1440px ===== */
+/* ================================================= */
+@media (min-width:1440px){
+  .hero-content{max-width:1280px}
+  main{max-width:1280px}
+  #products-list{grid-template-columns:repeat(3,1fr)}
+}
